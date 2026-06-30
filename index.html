@@ -1,0 +1,537 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Piyush Mishra | Portfolio</title>
+  <meta name="description" content="Portfolio of Piyush Mishra - B.Tech Computer Science student specializing in Software Development, AI/ML, and Cybersecurity.">
+  
+  <!-- Favicon placeholder or styling -->
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🚀</text></svg>">
+  
+  <!-- Styling and Fonts -->
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+  <!-- Navigation Bar -->
+  <header class="navbar" id="navbar">
+    <div class="container nav-container">
+      <a href="#home" class="logo">PM.dev</a>
+      
+      <nav>
+        <ul class="nav-links" id="nav-links">
+          <li class="nav-item active"><a href="#home">Home</a></li>
+          <li class="nav-item"><a href="#about">About</a></li>
+          <li class="nav-item"><a href="#skills">Skills</a></li>
+          <li class="nav-item"><a href="#projects">Projects</a></li>
+          <li class="nav-item"><a href="#certifications">Certifications</a></li>
+          <li class="nav-item"><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+
+      <div class="nav-actions">
+        <button class="theme-toggle" id="theme-toggle" aria-label="Toggle Theme">
+          <i class="fa-solid fa-moon"></i>
+          <i class="fa-solid fa-sun"></i>
+        </button>
+        <button class="mobile-menu-btn" id="mobile-menu-btn" aria-label="Open Navigation Menu">
+          <i class="fa-solid fa-bars"></i>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero" id="home">
+    <div class="hero-glow-1"></div>
+    <div class="hero-glow-2"></div>
+    <div class="container hero-content">
+      <span class="hero-subtitle">Welcome to my space</span>
+      <h1 class="hero-title">Hi, I'm <span>Piyush Mishra</span><br>I'm a <span id="typed-text"></span><span class="typed-cursor">|</span></h1>
+      <p class="hero-description">
+        I am a Computer Science & Engineering student passionate about engineering intelligent solutions. I build secure full-stack applications, develop AI/ML models, and analyze cybersecurity threats.
+      </p>
+      
+      <div class="hero-ctas">
+        <a href="#projects" class="btn btn-primary">
+          <span>View My Work</span>
+          <i class="fa-solid fa-arrow-right"></i>
+        </a>
+        <a href="#contact" class="btn btn-secondary">
+          <span>Contact Me</span>
+        </a>
+      </div>
+
+      <div class="social-links">
+        <a href="https://linkedin.com/in/piyush-mishra-a4212b2a5" target="_blank" rel="noopener noreferrer" class="social-icon" aria-label="LinkedIn Profile">
+          <i class="fa-brands fa-linkedin-in"></i>
+        </a>
+        <a href="mailto:piyush.s.mishra77@gmail.com" class="social-icon" aria-label="Email Me">
+          <i class="fa-solid fa-envelope"></i>
+        </a>
+        <a href="tel:+917796977247" class="social-icon" aria-label="Call Me">
+          <i class="fa-solid fa-phone"></i>
+        </a>
+        <a href="Piyush_Resume.pdf" target="_blank" class="social-icon" aria-label="Download Resume" title="Download Resume PDF">
+          <i class="fa-solid fa-file-pdf"></i>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- About & Education Section -->
+  <section class="section" id="about">
+    <div class="container">
+      <div class="section-header">
+        <h2 class="section-title">About Me & Education</h2>
+        <p class="section-subtitle">A summary of my background, focus areas, and academic timeline.</p>
+      </div>
+
+      <div class="about-grid">
+        <!-- Left: Details & Summary -->
+        <div class="about-info">
+          <h3>My Story</h3>
+          <p class="about-text">
+            I am currently in my 3rd year pursuing a Bachelor of Technology in Computer Science and Engineering. My academic journey is fueled by a desire to combine software development with AI and cybersecurity to create systems that make a tangible social impact.
+          </p>
+          <p class="about-text">
+            From developing gamified learning platforms for accessibility in rural education to simulating enterprise-level identity security policies, I enjoy finding creative solutions to technical challenges.
+          </p>
+
+          <div class="about-details">
+            <div class="detail-item">
+              <span class="detail-label">Location</span>
+              <span class="detail-val">Nagpur, Maharashtra, India</span>
+            </div>
+            <div class="detail-item">
+              <span class="detail-label">Email</span>
+              <span class="detail-val"><a href="mailto:piyush.s.mishra77@gmail.com">piyush.s.mishra77@gmail.com</a></span>
+            </div>
+            <div class="detail-item">
+              <span class="detail-label">Phone</span>
+              <span class="detail-val"><a href="tel:+917796977247">+91 77969 77247</a></span>
+            </div>
+            <div class="detail-item">
+              <span class="detail-label">Interests</span>
+              <span class="detail-val">Software Dev, AI/ML, Cybersec</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Right: Education Timeline -->
+        <div class="timeline-container">
+          <h3 style="margin-bottom: 2rem;">Education Timeline</h3>
+          <div class="timeline">
+            <!-- College -->
+            <div class="timeline-item">
+              <div class="timeline-dot"></div>
+              <div class="timeline-content glass-panel">
+                <span class="timeline-date">2023 - 2027 (Expected)</span>
+                <h4 class="timeline-title">B.Tech in Computer Science and Engineering</h4>
+                <p class="timeline-subtitle">Priyadarshini Bhagwati College of Engineering, Nagpur</p>
+                <p class="timeline-desc">Currently pursuing 3rd year. Maintaining an academic score of <strong>8.36 CGPA</strong>.</p>
+              </div>
+            </div>
+            
+            <!-- HSC -->
+            <div class="timeline-item">
+              <div class="timeline-dot"></div>
+              <div class="timeline-content glass-panel">
+                <span class="timeline-date">2023 Completed</span>
+                <h4 class="timeline-title">Higher Secondary Certificate (HSC)</h4>
+                <p class="timeline-subtitle">Dnyanganga Convent Jr College, Mouda, Nagpur</p>
+                <p class="timeline-desc">Completed senior secondary schooling with a score of <strong>69.0%</strong>.</p>
+              </div>
+            </div>
+
+            <!-- SSC -->
+            <div class="timeline-item">
+              <div class="timeline-dot"></div>
+              <div class="timeline-content glass-panel">
+                <span class="timeline-date">2021 Completed</span>
+                <h4 class="timeline-title">Secondary School Certificate (SSC)</h4>
+                <p class="timeline-subtitle">Dnyanganga Convent Jr College & School, Mouda</p>
+                <p class="timeline-desc">Completed high school education with a score of <strong>87.80%</strong>.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Skills Section -->
+  <section class="section" id="skills">
+    <div class="container">
+      <div class="section-header">
+        <h2 class="section-title">My Skills</h2>
+        <p class="section-subtitle">A collection of languages, frameworks, concepts, and soft skills I've mastered.</p>
+      </div>
+
+      <div class="skills-tabs">
+        <button class="tab-btn active" data-target="development">Development</button>
+        <button class="tab-btn" data-target="ai-ml">AI & Data</button>
+        <button class="tab-btn" data-target="security">Cybersecurity</button>
+        <button class="tab-btn" data-target="soft-skills">Interpersonal</button>
+      </div>
+
+      <div class="skills-container">
+        <!-- Development Skills -->
+        <div class="skills-pane active" id="development">
+          <div class="skill-card glass-panel">
+            <div class="skill-icon"><i class="fa-brands fa-java"></i></div>
+            <h4 class="skill-name">Java</h4>
+            <div class="skill-bar"><div class="skill-progress" data-width="85%"></div></div>
+          </div>
+          <div class="skill-card glass-panel">
+            <div class="skill-icon"><i class="fa-solid fa-leaf"></i></div>
+            <h4 class="skill-name">Spring Boot</h4>
+            <div class="skill-bar"><div class="skill-progress" data-width="80%"></div></div>
+          </div>
+          <div class="skill-card glass-panel">
+            <div class="skill-icon"><i class="fa-solid fa-database"></i></div>
+            <h4 class="skill-name">MySQL & Databases</h4>
+            <div class="skill-bar"><div class="skill-progress" data-width="80%"></div></div>
+          </div>
+          <div class="skill-card glass-panel">
+            <div class="skill-icon"><i class="fa-brands fa-html5"></i></div>
+            <h4 class="skill-name">HTML5 / CSS3</h4>
+            <div class="skill-bar"><div class="skill-progress" data-width="90%"></div></div>
+          </div>
+          <div class="skill-card glass-panel">
+            <div class="skill-icon"><i class="fa-brands fa-js"></i></div>
+            <h4 class="skill-name">JavaScript</h4>
+            <div class="skill-bar"><div class="skill-progress" data-width="75%"></div></div>
+          </div>
+        </div>
+
+        <!-- AI/ML Skills -->
+        <div class="skills-pane" id="ai-ml">
+          <div class="skill-card glass-panel">
+            <div class="skill-icon"><i class="fa-brands fa-python"></i></div>
+            <h4 class="skill-name">Python</h4>
+            <div class="skill-bar"><div class="skill-progress" data-width="80%"></div></div>
+          </div>
+          <div class="skill-card glass-panel">
+            <div class="skill-icon"><i class="fa-solid fa-brain"></i></div>
+            <h4 class="skill-name">Machine Learning (ML)</h4>
+            <div class="skill-bar"><div class="skill-progress" data-width="75%"></div></div>
+          </div>
+          <div class="skill-card glass-panel">
+            <div class="skill-icon"><i class="fa-solid fa-microchip"></i></div>
+            <h4 class="skill-name">Generative AI</h4>
+            <div class="skill-bar"><div class="skill-progress" data-width="80%"></div></div>
+          </div>
+          <div class="skill-card glass-panel">
+            <div class="skill-icon"><i class="fa-solid fa-terminal"></i></div>
+            <h4 class="skill-name">Prompt Engineering</h4>
+            <div class="skill-bar"><div class="skill-progress" data-width="85%"></div></div>
+          </div>
+        </div>
+
+        <!-- Cybersecurity Skills -->
+        <div class="skills-pane" id="security">
+          <div class="skill-card glass-panel">
+            <div class="skill-icon"><i class="fa-solid fa-shield-halved"></i></div>
+            <h4 class="skill-name">Cybersecurity Foundations</h4>
+            <div class="skill-bar"><div class="skill-progress" data-width="85%"></div></div>
+          </div>
+          <div class="skill-card glass-panel">
+            <div class="skill-icon"><i class="fa-solid fa-user-shield"></i></div>
+            <h4 class="skill-name">Identity & Access (IAM)</h4>
+            <div class="skill-bar"><div class="skill-progress" data-width="75%"></div></div>
+          </div>
+          <div class="skill-card glass-panel">
+            <div class="skill-icon"><i class="fa-solid fa-chart-line"></i></div>
+            <h4 class="skill-name">Data-Driven Decision Making</h4>
+            <div class="skill-bar"><div class="skill-progress" data-width="80%"></div></div>
+          </div>
+        </div>
+
+        <!-- Soft Skills -->
+        <div class="skills-pane" id="soft-skills">
+          <div class="skill-card glass-panel">
+            <div class="skill-icon"><i class="fa-solid fa-comments"></i></div>
+            <h4 class="skill-name">Communication</h4>
+            <div class="skill-bar"><div class="skill-progress" data-width="90%"></div></div>
+          </div>
+          <div class="skill-card glass-panel">
+            <div class="skill-icon"><i class="fa-solid fa-scale-balanced"></i></div>
+            <h4 class="skill-name">Decision Making</h4>
+            <div class="skill-bar"><div class="skill-progress" data-width="85%"></div></div>
+          </div>
+          <div class="skill-card glass-panel">
+            <div class="skill-icon"><i class="fa-solid fa-arrows-spin"></i></div>
+            <h4 class="skill-name">Adaptability</h4>
+            <div class="skill-bar"><div class="skill-progress" data-width="90%"></div></div>
+          </div>
+          <div class="skill-card glass-panel">
+            <div class="skill-icon"><i class="fa-solid fa-ear-listen"></i></div>
+            <h4 class="skill-name">Active Listening</h4>
+            <div class="skill-bar"><div class="skill-progress" data-width="85%"></div></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Projects Section -->
+  <section class="section" id="projects">
+    <div class="container">
+      <div class="section-header">
+        <h2 class="section-title">Featured Projects</h2>
+        <p class="section-subtitle">Real-world applications and simulation challenges I've developed.</p>
+      </div>
+
+      <div class="projects-grid">
+        <!-- Project 1: Smart India Hackathon -->
+        <article class="project-card glass-panel">
+          <div class="project-visual">
+            <div class="project-pattern"></div>
+            <div class="project-visual-icon"><i class="fa-solid fa-graduation-cap"></i></div>
+          </div>
+          <div class="project-body">
+            <span class="badge" style="align-self: flex-start; margin-bottom: 0.75rem;">Hackathon Winner Showcase</span>
+            <h3 class="project-title">SIH Gamified Learning Platform</h3>
+            <p class="project-desc">
+              Engineered an accessibility-focused prototype using Google AI Studio and Firebase. Developed 10+ interactive modules to support students in low-bandwidth rural environments. Optimized database queries in Firebase, boosting load times by 20%, and constructed a robust system capable of hosting 50+ parallel sessions.
+            </p>
+            <div class="project-tags">
+              <span class="project-tag">Google AI Studio</span>
+              <span class="project-tag">Firebase</span>
+              <span class="project-tag">JavaScript</span>
+              <span class="project-tag">EdTech</span>
+            </div>
+            <div class="project-links">
+              <a href="#contact" class="project-link">
+                <span>Inquire Info</span>
+                <i class="fa-solid fa-arrow-right"></i>
+              </a>
+            </div>
+          </div>
+        </article>
+
+        <!-- Project 2: E-Commerce REST API -->
+        <article class="project-card glass-panel">
+          <div class="project-visual">
+            <div class="project-pattern" style="background-image: radial-gradient(var(--secondary-color) 1px, transparent 1px);"></div>
+            <div class="project-visual-icon" style="color: var(--secondary-color);"><i class="fa-solid fa-cart-shopping"></i></div>
+          </div>
+          <div class="project-body">
+            <span class="badge" style="align-self: flex-start; margin-bottom: 0.75rem; background: rgba(168, 85, 247, 0.1); color: var(--secondary-color); border-color: rgba(168, 85, 247, 0.2);">Full Stack Developer Project</span>
+            <h3 class="project-title">Java REST API E-Commerce Platform</h3>
+            <p class="project-desc">
+              Created a fully scalable e-commerce back-end utilizing Java, Spring Boot, and Hibernate. Handled core transaction REST interfaces, optimized table relationships in MySQL for absolute data integrity, and implemented a responsive front-end interface using HTML5, CSS3, and JavaScript.
+            </p>
+            <div class="project-tags">
+              <span class="project-tag">Java</span>
+              <span class="project-tag">Spring Boot</span>
+              <span class="project-tag">MySQL</span>
+              <span class="project-tag">Hibernate</span>
+            </div>
+            <div class="project-links">
+              <a href="#contact" class="project-link" style="color: var(--secondary-color);">
+                <span>Details Coming Soon</span>
+                <i class="fa-solid fa-clock"></i>
+              </a>
+            </div>
+          </div>
+        </article>
+
+        <!-- Project 3: Cyber Security Breach Simulation -->
+        <article class="project-card glass-panel">
+          <div class="project-visual">
+            <div class="project-pattern" style="background-image: radial-gradient(var(--accent-color) 1px, transparent 1px);"></div>
+            <div class="project-visual-icon" style="color: var(--accent-color);"><i class="fa-solid fa-terminal"></i></div>
+          </div>
+          <div class="project-body">
+            <span class="badge" style="align-self: flex-start; margin-bottom: 0.75rem; background: rgba(6, 182, 212, 0.1); color: var(--accent-color); border-color: rgba(6, 182, 212, 0.2);">Simulation & Analyst Work</span>
+            <h3 class="project-title">Cybersecurity Threat Simulation Tracker</h3>
+            <p class="project-desc">
+              Created an activity log parser and threat detection tracker simulating real-world server logs based on Deloitte and TCS simulations. Gained capabilities in reading logs, tracing suspicious client access tokens, auditing breach patterns, and establishing mitigation responses.
+            </p>
+            <div class="project-tags">
+              <span class="project-tag">Log Auditing</span>
+              <span class="project-tag">IAM Principles</span>
+              <span class="project-tag">Threat Mitigation</span>
+              <span class="project-tag">Python</span>
+            </div>
+            <div class="project-links">
+              <a href="#contact" class="project-link" style="color: var(--accent-color);">
+                <span>Read Incident Summary</span>
+                <i class="fa-solid fa-arrow-right"></i>
+              </a>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Certifications Section -->
+  <section class="section" id="certifications">
+    <div class="container">
+      <div class="section-header">
+        <h2 class="section-title">Certifications & Experience</h2>
+        <p class="section-subtitle">Professional milestones and job simulations completing my expert profile.</p>
+      </div>
+
+      <div class="certifications-grid">
+        <!-- Cert 1 -->
+        <div class="cert-card glass-panel">
+          <div class="cert-badge-wrapper"><i class="fa-solid fa-circle-check"></i></div>
+          <div class="cert-info">
+            <span class="cert-issuer">IBM SkillsBuild</span>
+            <h3 class="cert-title">Getting Started with Cybersecurity</h3>
+            <p class="cert-desc">Built essential knowledge of threat awareness, risk modeling, and standard data protection policies to shield modern digital interfaces.</p>
+          </div>
+        </div>
+
+        <!-- Cert 2 -->
+        <div class="cert-card glass-panel">
+          <div class="cert-badge-wrapper"><i class="fa-solid fa-circle-check"></i></div>
+          <div class="cert-info">
+            <span class="cert-issuer">IBM SkillsBuild</span>
+            <h3 class="cert-title">Getting Started with Artificial Intelligence</h3>
+            <p class="cert-desc">Studied core AI mechanisms, real-world models, and practical application schemes, focusing on data-driven corporate decision-making.</p>
+          </div>
+        </div>
+
+        <!-- Cert 3 -->
+        <div class="cert-card glass-panel">
+          <div class="cert-badge-wrapper"><i class="fa-solid fa-circle-check"></i></div>
+          <div class="cert-info">
+            <span class="cert-issuer">Self-paced / Certification</span>
+            <h3 class="cert-title">Java Full Stack Developer</h3>
+            <p class="cert-desc">Developed server-side REST APIs utilizing Spring Boot and structured MySQL schemas, connecting back-end engines with responsive front-ends.</p>
+          </div>
+        </div>
+
+        <!-- Cert 4 -->
+        <div class="cert-card glass-panel">
+          <div class="cert-badge-wrapper"><i class="fa-solid fa-circle-check"></i></div>
+          <div class="cert-info">
+            <span class="cert-issuer">Tata Consultancy Services</span>
+            <h3 class="cert-title">Cybersecurity Analyst Job Simulation</h3>
+            <p class="cert-desc">Simulated consulting tasks around Identity & Access Management (IAM), aligning security patterns with enterprise goals, and detailing system structures.</p>
+          </div>
+        </div>
+
+        <!-- Cert 5 -->
+        <div class="cert-card glass-panel">
+          <div class="cert-badge-wrapper"><i class="fa-solid fa-circle-check"></i></div>
+          <div class="cert-info">
+            <span class="cert-issuer">Deloitte Australia</span>
+            <h3 class="cert-title">Cybersecurity Job Simulation</h3>
+            <p class="cert-desc">Completed job-like tasks mapping network client logs, detecting suspicious access indicators, and presenting threat logs to support breach resolution.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section class="section" id="contact">
+    <div class="container">
+      <div class="section-header">
+        <h2 class="section-title">Get In Touch</h2>
+        <p class="section-subtitle">Have a project, job opportunity, or query? Fill out the form or reach out directly.</p>
+      </div>
+
+      <div class="contact-grid">
+        <!-- Info Cards -->
+        <div class="contact-info-panel">
+          <div class="contact-card glass-panel">
+            <div class="contact-icon"><i class="fa-solid fa-envelope"></i></div>
+            <div class="contact-details-text">
+              <h4>Email Me</h4>
+              <p><a href="mailto:piyush.s.mishra77@gmail.com">piyush.s.mishra77@gmail.com</a></p>
+            </div>
+          </div>
+
+          <div class="contact-card glass-panel">
+            <div class="contact-icon"><i class="fa-solid fa-phone"></i></div>
+            <div class="contact-details-text">
+              <h4>Call Me</h4>
+              <p><a href="tel:+917796977247">+91 77969 77247</a></p>
+            </div>
+          </div>
+
+          <div class="contact-card glass-panel">
+            <div class="contact-icon"><i class="fa-brands fa-linkedin-in"></i></div>
+            <div class="contact-details-text">
+              <h4>LinkedIn</h4>
+              <p><a href="https://linkedin.com/in/piyush-mishra-a4212b2a5" target="_blank" rel="noopener noreferrer">piyush-mishra-a4212b2a5</a></p>
+            </div>
+          </div>
+
+          <div class="contact-card glass-panel">
+            <div class="contact-icon"><i class="fa-solid fa-location-dot"></i></div>
+            <div class="contact-details-text">
+              <h4>Location</h4>
+              <p>Nagpur, Maharashtra, India</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Contact Form -->
+        <form class="contact-form glass-panel" id="contact-form">
+          <div class="form-group-row">
+            <div class="form-group">
+              <label for="name" class="form-label">Full Name</label>
+              <input type="text" id="name" class="form-input" placeholder="Your Name" required>
+            </div>
+            <div class="form-group">
+              <label for="email" class="form-label">Email Address</label>
+              <input type="email" id="email" class="form-input" placeholder="Your Email" required>
+            </div>
+          </div>
+          
+          <div class="form-group">
+            <label for="subject" class="form-label">Subject</label>
+            <input type="text" id="subject" class="form-input" placeholder="Feedback/Project/Collaboration" required>
+          </div>
+
+          <div class="form-group">
+            <label for="message" class="form-label">Message</label>
+            <textarea id="message" class="form-input" placeholder="Write your message here..." required></textarea>
+          </div>
+
+          <button type="submit" class="btn btn-primary" style="width: 100%; justify-content: center;">
+            <span>Send Message</span>
+            <i class="fa-solid fa-paper-plane"></i>
+          </button>
+          
+          <div class="form-status" id="form-status"></div>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container footer-content">
+      <button class="back-to-top" id="back-to-top" aria-label="Back to top" title="Scroll to Top">
+        <i class="fa-solid fa-arrow-up"></i>
+      </button>
+      <div class="logo">PM.dev</div>
+      <div class="social-links" style="margin-top: 0.5rem; margin-bottom: 0.5rem;">
+        <a href="https://linkedin.com/in/piyush-mishra-a4212b2a5" target="_blank" rel="noopener noreferrer" class="social-icon" style="width: 2.2rem; height: 2.2rem; font-size: 1rem;" aria-label="LinkedIn Profile">
+          <i class="fa-brands fa-linkedin-in"></i>
+        </a>
+        <a href="mailto:piyush.s.mishra77@gmail.com" class="social-icon" style="width: 2.2rem; height: 2.2rem; font-size: 1rem;" aria-label="Email Me">
+          <i class="fa-solid fa-envelope"></i>
+        </a>
+      </div>
+      <p class="copyright">
+        &copy; 2026 Piyush Mishra. Built with vanilla HTML, CSS, and JS. All rights reserved.
+      </p>
+    </div>
+  </footer>
+
+  <!-- Scripts -->
+  <script src="script.js"></script>
+</body>
+</html>
