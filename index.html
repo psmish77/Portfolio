@@ -26,16 +26,17 @@ section{padding:clamp(72px,9vw,130px) 0}.sec-head{display:flex;justify-content:s
 .visual{min-height:360px;border-radius:28px;padding:34px;display:flex;flex-direction:column;justify-content:space-between;background:linear-gradient(145deg,#211D5A,#6D4CFF 58%,#B7A6FF);color:#fff;box-shadow:0 30px 70px rgba(109,76,255,.22);transition:.35s}.visual.alt{background:linear-gradient(145deg,#19173D,#3B2E8F 55%,#E7DCC8);color:#fff}.visual:hover{transform:translateY(-6px) rotate(-.4deg)}
 .visual h3{font-size:clamp(2.4rem,5vw,4.8rem)}.tags{display:flex;gap:9px;flex-wrap:wrap}.tag{border:1px solid currentColor;border-radius:999px;padding:6px 12px;font-size:.78rem;font-weight:700}
 .work-copy h3{font-size:clamp(2.4rem,5vw,4.6rem);margin:14px 0}.work-copy p{color:var(--muted);font-size:1.08rem;max-width:620px}.arrow{font-weight:800;text-decoration:none;color:var(--violet)}
+.about-grid{display:grid;grid-template-columns:.85fr 1.15fr;gap:clamp(32px,6vw,90px);align-items:center}.portrait{position:relative}.portrait img{width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:28px;filter:saturate(.92);box-shadow:0 30px 70px rgba(25,23,61,.18)}.portrait:after{content:"Nagpur · India";position:absolute;left:22px;bottom:22px;background:rgba(247,245,239,.9);backdrop-filter:blur(10px);padding:9px 14px;border-radius:999px;font-family:"JetBrains Mono",monospace;font-size:.7rem;font-weight:700;letter-spacing:.12em;text-transform:uppercase}.about-copy h2{font-size:clamp(3rem,6.5vw,6rem);margin:18px 0 26px}.about-copy p{color:var(--muted);font-size:1.08rem;max-width:680px}.about-copy p strong{color:var(--ink)}.facts{margin-top:34px;border-top:1px solid var(--ink)}.fact{display:grid;grid-template-columns:170px 1fr;gap:24px;padding:16px 0;border-bottom:1px solid var(--line)}.fact span:first-child{color:var(--violet)}.blog-empty{border-top:1px solid var(--ink);border-bottom:1px solid var(--line);padding:clamp(42px,7vw,84px) 0;display:grid;grid-template-columns:180px 1fr;gap:32px;align-items:start}.blog-empty h3{font-size:clamp(2.2rem,5vw,4.5rem);max-width:900px}.blog-empty p{color:var(--muted);max-width:680px}
 .rule-list{border-top:1px solid var(--ink)}.rule{display:grid;grid-template-columns:180px 1fr 1fr;gap:32px;padding:34px 0;border-bottom:1px solid var(--line)}.rule h3{font-size:2rem}.rule p{color:var(--muted);margin:0}
 .skills{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.skill{background:var(--card);border:1px solid var(--line);border-radius:24px;padding:30px}.skill h3{font-size:2rem;margin-bottom:18px}.skill p{color:var(--muted)}
 .edu{display:grid;grid-template-columns:1.2fr .8fr;gap:50px;background:var(--ink);color:#fff;border-radius:34px;padding:clamp(34px,6vw,72px)}.edu h2{font-size:clamp(2.8rem,6vw,5.6rem)}.edu p{color:#CFCBE8}.cgpa{font-family:Fraunces,serif;font-size:clamp(5rem,11vw,10rem);line-height:.9;color:#B7A6FF}
 footer{padding:110px clamp(20px,5vw,72px) 36px;background:var(--violet);color:#fff}footer h2{font-size:clamp(4rem,11vw,11rem)}footer a{text-decoration:none}.foot-links{display:flex;gap:16px;flex-wrap:wrap;margin:42px 0}.foot-links a{border:1px solid rgba(255,255,255,.55);padding:13px 20px;border-radius:999px;font-weight:700}.foot-links a:hover{background:#fff;color:var(--violet)}
 .bottom{display:flex;justify-content:space-between;gap:20px;border-top:1px solid rgba(255,255,255,.35);padding-top:22px;font-size:.88rem}
 .reveal{opacity:0;transform:translateY(34px);transition:opacity .8s ease,transform .8s ease}.reveal.visible{opacity:1;transform:none}
-@media(max-width:820px){.links{display:none}.hero-grid,.work-row,.edu{grid-template-columns:1fr}.work-row:nth-child(even) .visual{order:0}.skills{grid-template-columns:1fr}.rule{grid-template-columns:1fr;gap:10px}.sec-head{display:block}.visual{min-height:300px}.bottom{flex-direction:column}}
+@media(max-width:820px){.links{display:none}.hero-grid,.work-row,.edu,.about-grid,.blog-empty{grid-template-columns:1fr}.fact{grid-template-columns:1fr;gap:4px}.work-row:nth-child(even) .visual{order:0}.skills{grid-template-columns:1fr}.rule{grid-template-columns:1fr;gap:10px}.sec-head{display:block}.visual{min-height:300px}.bottom{flex-direction:column}}
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}.reveal{opacity:1;transform:none}}
 </style></head><body>
-<nav><a class="logo" href="#">Piyush<span>.</span></a><div class="links"><a href="#work">Work</a><a href="#experience">Experience</a><a href="#skills">Skills</a><a href="#education">Education</a><a href="#connect">Connect ↗</a></div></nav>
+<nav><a class="logo" href="#">Piyush<span>.</span></a><div class="links"><a href="#about">About</a><a href="#work">Work</a><a href="#experience">Experience</a><a href="#blog">Blog</a><a href="#education">Education</a><a href="#connect">Connect ↗</a></div></nav>
 <main class="wrap">
 <header class="hero reveal"><p class="mono eyebrow">Nagpur, India · Available for opportunities</p>
 <h1>Backend<br><em>developer</em> &<br>AI evaluator.</h1>
@@ -44,30 +45,48 @@ footer{padding:110px clamp(20px,5vw,72px) 36px;background:var(--violet);color:#f
 <div class="cta"><a class="btn primary" href="#work">Selected work ↓</a><a class="btn" href="https://github.com/psmish77" target="_blank" rel="noreferrer">GitHub ↗</a><a class="btn" href="https://www.linkedin.com/in/piyush-mishra-a4212b2a5" target="_blank" rel="noreferrer">LinkedIn ↗</a></div></header>
 <div class="marquee" aria-hidden="true"><div>Java ✦ Spring Boot ✦ MySQL ✦ REST APIs ✦ JWT ✦ AI Evaluation ✦ Java ✦ Spring Boot ✦ MySQL ✦ REST APIs ✦ JWT ✦ AI Evaluation ✦&nbsp;</div></div>
 
-<section id="work"><div class="sec-head reveal"><div><p class="mono eyebrow">01 — Selected work</p><h2>Things I’ve<br><em>built.</em></h2></div><p class="mono">2025 — 2027</p></div>
+<section id="about"><div class="about-grid reveal">
+<div class="portrait"><img src="https://avatars.githubusercontent.com/u/199744200?v=4" alt="Portrait of Piyush Mishra" loading="lazy"></div>
+<div class="about-copy"><p class="mono eyebrow">01 — About</p><h2>Engineer by training.<br><em>Evaluator by practice.</em></h2>
+<p>I’m <strong>Piyush Mishra</strong>, a backend developer and freelance AI model evaluator from <strong>Nagpur, Maharashtra</strong>. I build secure, structured backends with <strong>Java, Spring Boot, MySQL, REST APIs and JWT</strong> — and I spend my freelance hours at <strong>Outlier AI</strong> (~1 year) judging model responses against detailed guidelines, where language, consistency and judgement matter as much as code.</p>
+<p>That combination is my edge: I understand how systems are built <em>and</em> how their outputs should be evaluated. As a native <strong>Hindi and Marathi</strong> speaker fluent in English, I bring a multilingual eye to AI data work; as a developer, I bring structure to everything I review.</p>
+<p>My projects include a <strong>Smart India Hackathon gamified learning platform</strong> and a <strong>Spring Boot e-commerce REST API</strong> with JWT authentication. I’m a final-year <strong>B.Tech CSE student at Priyadarshini Bhagwati College of Engineering, Nagpur</strong> (graduating 2027, CGPA 8.36), open to <strong>intern and fresher backend roles</strong> as well as <strong>AI data and evaluation work</strong>.</p>
+<div class="facts">
+<div class="fact"><span class="mono">Based in</span><span>Nagpur, Maharashtra, India</span></div>
+<div class="fact"><span class="mono">Currently</span><span>Freelance AI Model Evaluator · Outlier AI</span></div>
+<div class="fact"><span class="mono">Studying</span><span>B.Tech CSE, PBCOE Nagpur · Class of 2027 · CGPA 8.36</span></div>
+<div class="fact"><span class="mono">Languages</span><span>Hindi native · Marathi native · English fluent</span></div>
+<div class="fact"><span class="mono">Open to</span><span>Backend intern / fresher roles · AI data & evaluation roles</span></div>
+</div>
+<div class="cta"><a class="btn primary" href="https://www.linkedin.com/in/piyush-mishra-a4212b2a5" target="_blank" rel="noreferrer">LinkedIn profile ↗</a><a class="btn" href="#connect">Get in touch</a></div>
+</div></div></section>
+
+<section id="work"><div class="sec-head reveal"><div><p class="mono eyebrow">02 — Selected work</p><h2>Things I’ve<br><em>built.</em></h2></div><p class="mono">2025 — 2027</p></div>
 <article class="work-row reveal"><div class="visual"><span class="mono">Smart India Hackathon</span><h3>Learn.<br>Play.<br>Progress.</h3><div class="tags"><span class="tag">Gamification</span><span class="tag">Learning</span><span class="tag">Team Project</span></div></div>
 <div class="work-copy"><div class="num">01</div><h3>Gamified Learning Platform</h3><p>A Smart India Hackathon project designed to make learning more engaging through game mechanics, progress feedback and learner motivation.</p><a class="arrow" href="https://github.com/psmish77?tab=repositories" target="_blank" rel="noreferrer">View on GitHub ↗</a></div></article>
 
 <article class="work-row reveal"><div class="work-copy"><div class="num">02</div><h3>E-Commerce REST API</h3><p>A backend service built with Java and Spring Boot, using MySQL for persistence and JWT-based authentication for secure API access.</p><a class="arrow" href="https://github.com/psmish77?tab=repositories" target="_blank" rel="noreferrer">View on GitHub ↗</a></div>
 <div class="visual alt"><span class="mono">Backend Engineering</span><h3>Secure.<br>Structured.<br>Scalable.</h3><div class="tags"><span class="tag">Java</span><span class="tag">Spring Boot</span><span class="tag">MySQL</span><span class="tag">JWT</span></div></div></article></section>
 
-<section id="experience"><div class="sec-head reveal"><div><p class="mono eyebrow">02 — Experience</p><h2>Work with<br><em>judgement.</em></h2></div></div>
+<section id="experience"><div class="sec-head reveal"><div><p class="mono eyebrow">03 — Experience</p><h2>Work with<br><em>judgement.</em></h2></div></div>
 <div class="rule-list reveal">
 <div class="rule"><span class="mono">~1 year · Freelance</span><h3>AI Model Evaluator<br>& Data Annotator</h3><p><strong>Outlier AI.</strong> Evaluating model responses, annotating data and applying detailed guidelines across language and multimodal tasks with consistency and care.</p></div>
 <div class="rule"><span class="mono">Backend</span><h3>Java Developer</h3><p>Designing REST APIs and backend systems with Spring Boot, MySQL, authentication and clean project structure.</p></div>
 <div class="rule"><span class="mono">Languages</span><h3>Hindi · Marathi · English</h3><p>Native Hindi and Marathi, fluent English — a practical advantage for multilingual AI evaluation and user-focused products.</p></div>
 </div></section>
 
-<section id="skills"><div class="sec-head reveal"><div><p class="mono eyebrow">03 — Skills</p><h2>Tools of<br><em>the trade.</em></h2></div></div>
+<section id="skills"><div class="sec-head reveal"><div><p class="mono eyebrow">04 — Skills</p><h2>Tools of<br><em>the trade.</em></h2></div></div>
 <div class="skills reveal">
 <div class="skill"><p class="mono">Backend</p><h3>Java & Spring</h3><p>Java · Spring Boot · REST APIs · JWT Authentication</p></div>
 <div class="skill"><p class="mono">Data</p><h3>Databases</h3><p>MySQL · SQL · Data modelling · API persistence</p></div>
 <div class="skill"><p class="mono">AI Work</p><h3>Evaluation</h3><p>Model evaluation · Data annotation · Quality review · Multilingual tasks</p></div>
 </div></section>
 
-<section id="education"><div class="edu reveal"><div><p class="mono" style="color:#B7A6FF">04 — Education</p><h2>Final-year<br><em>B.Tech CSE.</em></h2><p>Priyadarshini Bhagwati College of Engineering, Nagpur<br>Graduating 2027</p></div><div><div class="cgpa">8.36</div><p class="mono">Current CGPA</p></div></div></section>
+<section id="education"><div class="edu reveal"><div><p class="mono" style="color:#B7A6FF">05 — Education</p><h2>Final-year<br><em>B.Tech CSE.</em></h2><p>Priyadarshini Bhagwati College of Engineering, Nagpur<br>Graduating 2027</p></div><div><div class="cgpa">8.36</div><p class="mono">Current CGPA</p></div></div></section>
+<section id="blog"><div class="sec-head reveal"><div><p class="mono eyebrow">06 — Blog / Writing</p><h2>Notes, soon.<br><em>In public.</em></h2></div><p class="mono">Coming soon</p></div>
+<div class="blog-empty reveal"><span class="mono" style="color:var(--violet)">✦ First posts<br>in progress</span><div><h3>Blogs coming soon — notes on backend, AI data work and building in public.</h3><p>Spring Boot patterns, lessons from evaluating AI models, and honest notes from a final-year engineer shipping projects from Nagpur. No filler — first post lands here when it’s worth reading.</p></div></div></section>
 </main>
-<footer id="connect"><p class="mono">05 — Connect</p><h2>Let’s build<br><em style="color:#E7DCC8">something real.</em></h2>
+<footer id="connect"><p class="mono">07 — Connect</p><h2>Let’s build<br><em style="color:#E7DCC8">something real.</em></h2>
 <div class="foot-links"><a href="mailto:piyush.s.mishra77@gmail.com">piyush.s.mishra77@gmail.com ↗</a><a href="https://github.com/psmish77" target="_blank" rel="noreferrer">GitHub ↗</a><a href="https://www.linkedin.com/in/piyush-mishra-a4212b2a5" target="_blank" rel="noreferrer">LinkedIn ↗</a></div>
 <div class="bottom"><span>© 2026 Piyush Mishra</span><span>Nagpur, Maharashtra, India</span><a href="#">Back to top ↑</a></div></footer>
 <script>
