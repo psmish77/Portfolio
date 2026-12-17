@@ -89,6 +89,10 @@ button.term.key:hover,button.term.key:focus-visible,button.term.key[aria-pressed
 .type-portrait{position:absolute;inset:0;max-width:none;margin:0;padding:0;overflow:hidden;-webkit-mask-image:url(/Portfolio/assets/piyush-mask.png);mask-image:url(/Portfolio/assets/piyush-mask.png);-webkit-mask-size:100% 100%;mask-size:100% 100%}
 .type-portrait .trow{width:100%;height:3.85%;align-items:center}
 @media(max-width:1024px){.portrait-stage{margin:0 auto}}
+
+/* nav blur audit: transparent at top, cream blur + hairline after scroll */
+nav{background:transparent}
+nav.scrolled{background:rgba(246,245,240,.78);backdrop-filter:blur(18px) saturate(1.4);-webkit-backdrop-filter:blur(18px) saturate(1.4);border-bottom:1px solid var(--line);box-shadow:0 10px 40px rgba(23,20,43,.05)}
 </style></head><body>
 <nav><div class="wrap navin"><a class="wordmark" href="/Portfolio/">Piyush Mishra<i>.</i></a><div class="links"><a class="mono " href="/Portfolio/work/">Work</a><a class="mono " href="/Portfolio/blog/">Blog</a><a class="mono active" href="/Portfolio/about/">About</a><a class="mono" href="https://www.linkedin.com/in/piyush-mishra-a4212b2a5" target="_blank" rel="noopener">LinkedIn ↗</a><a class="mono pill" href="/Portfolio/Piyush_Mishra_Resume.pdf" download>Resume ↓</a></div></div></nav>
 <main>
@@ -124,4 +128,7 @@ const toc=[...document.querySelectorAll('.toc a')];if(toc.length){const so=new I
 
 if(!reduced&&window.Lenis){const lenis=new Lenis({duration:1.15,smoothWheel:true});function raf(t){lenis.raf(t);requestAnimationFrame(raf)}requestAnimationFrame(raf);if(window.ScrollTrigger)lenis.on('scroll',ScrollTrigger.update)}
 if(!reduced&&window.gsap&&window.ScrollTrigger){gsap.registerPlugin(ScrollTrigger);gsap.utils.toArray('.project,.card,.writing-row,.empty,.facts,.skills').forEach(el=>gsap.fromTo(el,{y:36,opacity:0},{y:0,opacity:1,duration:.9,ease:'power3.out',scrollTrigger:{trigger:el,start:'top 88%'}}));gsap.fromTo('.hero-title span',{y:70,opacity:0},{y:0,opacity:1,duration:1,stagger:.12,ease:'power3.out',delay:.1})}
+
+// scrollspy: home Work/Writing sections + route active preserved elsewhere
+(()=>{const links={work:document.querySelector('.links a[href="/Portfolio/work/"]'),blog:document.querySelector('.links a[href="/Portfolio/blog/"]')};const secs=[['work',document.getElementById('work')]];const writing=document.querySelector('.writing-row');if(writing)secs.push(['blog',writing.closest('section')]);if(!secs[0][1])return;const so=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){Object.values(links).forEach(a=>a&&a.classList.remove('active'));const k=secs.find(s=>s[1]===e.target)?.[0];if(k&&links[k])links[k].classList.add('active')}}),{rootMargin:'-30% 0px -55%'});secs.forEach(s=>s[1]&&so.observe(s[1]))})();
 </script></body></html>
